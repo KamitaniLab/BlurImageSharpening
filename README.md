@@ -5,16 +5,18 @@ We demonstrate in this papar the sharpening effect occuring in the visual cortex
 
 ## Data
 
-The fMRI data for five subjects (decoder training and blurred test images) and visual features of DNN layers from 1 to 8 (extracted via [Matconvnet](http://www.vlfeat.org/matconvnet/)) are available from [BrainLiner](http://brainliner.jp/data/brainliner/Blur_Image_Sharpening).
+The fMRI data for five subjects (decoder training and blurred test images) and visual features of DNN layers from 1 to 8 (extracted via [Matconvnet](http://www.vlfeat.org/matconvnet/)) were previously available from BrainLiner, which has been shut down.
+The raw fMRI data and the preprocessed fMRI data (in `derivatives/preproc-spm`) are available at [OpenNeuro](https://openneuro.org/datasets/ds003661).
+The data files used by this code (listed below) are being prepared for re-release; please contact <kamitanilab@gmail.com>.
 
 Data files:
 
-- [ImageFeatures.mat](http://brainliner.jp/download/51/downloadSupplementaryFile)
-- [Subject1.mat](http://brainliner.jp/download/53/downloadSupplementaryFile)
-- [Subject2.mat](http://brainliner.jp/download/55/downloadSupplementaryFile)
-- [Subject3.mat](http://brainliner.jp/download/52/downloadSupplementaryFile)
-- [Subject4.mat](http://brainliner.jp/download/54/downloadSupplementaryFile)
-- [Subject5.mat](http://brainliner.jp/download/56/downloadSupplementaryFile)
+- `ImageFeatures.mat`
+- `Subject1.mat`
+- `Subject2.mat`
+- `Subject3.mat`
+- `Subject4.mat`
+- `Subject5.mat`
 
 You can request stimulus images at <https://forms.gle/gSF3AtZ7bwcBr8XX8>.
 
